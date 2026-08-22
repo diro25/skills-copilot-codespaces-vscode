@@ -2,4 +2,5 @@
 
 My clone repository
 git add 
+git commit 
 
