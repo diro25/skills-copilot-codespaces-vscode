@@ -5,3 +5,4 @@ My clone repository
 # git commit 
 
 one ready this already 
+git loog and also
